@@ -1,0 +1,5 @@
+{
+  "name": "Blog Post Idea Generator",
+  "description": "An app that reminds business owners to create blog posts by generating fresh content ideas using the Gemini API.",
+  "requestFramePermissions": []
+}
